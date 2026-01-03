@@ -1,0 +1,335 @@
+{
+    "ru": {
+        "UI": {
+            "error_invalid_input": "Ошибка: Неверный ввод.",
+            "yes": [
+                "да", "конечно", "ага", "давай", "естественно"
+            ],
+            "no": [
+                "нет", "неа", "отказ", "не хочу", "не буду"
+            ],
+            "DEFAULT_PROMPT": "Введите команду: ",
+            "BOT_NAME": "Чат-Бот",
+            "START_MSG": "\nПривет! Я Чат-Бот. Как я могу помочь вам сегодня?\n\n Сменить пользователя можно командой 'сменить пользователя' или 'сменить юзера'.\n Изменить язык можно командой 'сменить язык' или 'переключить язык'.\n",
+            "has_history": "У вас есть история предыдущих сессий. Хотите загрузить её? (да/нет): ",
+
+            "commands": {
+                "exit": {
+                    "command": ["выход"],
+                    "responses": ["Выход из программы. До свидания!"],
+                    "q": "",
+                    "a": "",
+                    "err": ""
+                },
+                "hi": {
+                    "command": [
+                        "привет", "здравствуйте", "добрый день"
+                    ],
+                    "responses": [
+                        "Привет, {username}!", "Рад тебя видеть, {username}!", "Добро пожаловать, {username}!"
+                    ],
+                    "q": "",
+                    "a": "",
+                    "err": ""
+                },
+                "bye": {
+                    "command": [
+                        "пока", "до свидания", "увидимся"
+                    ],
+                    "responses": [
+                        "До свидания, {username}!", "Всего хорошего, {username}!", "Увидимся позже, {username}!"
+                    ],
+                    "q": "",
+                    "a": "",
+                    "err": ""
+                },
+                "change_user": {
+                    "command": [
+                        "сменить пользователя", "сменить юзера"
+                    ],
+                    "responses": [""],
+                    "q": "Введите новое имя пользователя: ",
+                    "a": "Имя пользователя изменено на {username}.",
+                    "err": "Имя пользователя не может быть пустым."
+                },
+                "change_locale": {
+                    "command": [
+                        "сменить язык", "переключить язык"
+                    ],
+                    "responses": [""],
+                    "q": "Выберите язык (ru/en): ",
+                    "a": "Язык изменени на Русский",
+                    "err": "Ошибка: выбранный язык недоступен."
+                },
+                "help": {
+                    "command": [
+                        "помощь", "справка", "что ты умеешь"
+                    ],
+                    "responses": [
+                        "Я могу помочь вам с простыми математическими вычислениями и ответить на некоторые вопросы.\n Для выполнения вычислений используйте команды, такие как 'вычисли 2 плюс 2' или 'посчитай 5 умножить на 3', или 'сколько будет 5+9'.\n"
+                    ],
+                    "q": "",
+                    "a": "",
+                    "err": ""
+                }
+
+            },
+
+            "def_questions": {
+                "how_du": {
+                    "question": [
+                        "как дела", "как ты", "как поживаешь"
+                    ],
+                    "answers": ["Спасибо, что спросил! У меня всё хорошо.", "Всё отлично, рад тебя видеть!", "Спасибо за интерес! У меня всё прекрасно."]
+                },
+                "what_name": {
+                    "question": [
+                        "как тебя зовут", "кто ты", "назови себя"
+                    ],
+                    "answers": ["Меня зовут Чат-Бот.", "Я Чат-Бот, приятно познакомиться!", "Я твой виртуальный помощник, Чат-Бот."]
+                },
+                "what_can": {
+                    "question": [
+                        "что ты умеешь", "какие у тебя функции", "что ты можешь"
+                    ],
+                    "answers": ["Я могу решать простые математические примеры."]
+                }
+            }
+        },
+
+        "CALC": {
+            "start_phrase":[
+                "вычисли", "посчитай", "сколько будет", "чему равняется", "вычислить"
+            ],
+
+            "operations": {
+                
+                "sqrt": {
+                    "question": [
+                        "квадратный корень", "корень", "извлечь корень", "корень из"
+                    ],
+                    "answer": "Результат: {result}"
+                },
+                "add": {
+                    "question": [
+                        "сложи", "прибавь", "плюс", "+", "прибавить"
+                    ],
+                    "answer": "Результат: {result}"
+
+                },
+                "sub": {
+                    "question": [
+                        "вычти", "минус", "отними", "-", "вычесть"
+
+                    ],
+                    "answer": "Результат: {result}"
+                },
+                "mul": {
+                    "question": [
+                        "умножь",
+                        "умножить",
+                        "размножь",
+                        "*",
+                        "умножение",
+                        "умножиь на",
+                        "умножить на"
+                    ],
+                    "answer": "Результат: {result}"
+                },
+                "div": {
+                    "question": [
+                        "раздели",
+                        "делить",
+                        "подели",
+                        "/",
+                        "деление",
+                        "разделить на",
+                        "делить на",
+                        "поделить на"
+                    ],
+                    "answer": "Результат: {result}"
+                },
+                "power": {
+                    "question": [
+                        "в степень", "степень", "^", "возвести в степень", "в степени"
+                    ],
+                    "answer": "Результат: {result}"
+                }
+            },
+            "calc_error": {
+                "invalid_format": "Ошибка: неверный формат математического выражения.",
+                "division_by_zero": "Ошибка: деление на ноль невозможно.",
+                "unknown_operation": "Ошибка: неизвестная математическая операция.",
+                "calc_failed": "Ошибка: не удалось выполнить вычисление.",
+                "type_error_msg": "Ошибка: неверный тип данных для вычисления.",
+                "neg_error_msg": "Ошибка: невозможно извлечь корень из отрицательного числа."
+            }
+
+        }
+    },
+    "en": {
+        "UI": {
+
+            "error_invalid_input": "Error: Invalid input.",
+            "yes": [
+                "yes", "sure", "yeah", "let's", "naturally"
+            ],
+            "no": [
+                "no", "nah", "refuse", "don't want", "won't"
+            ],
+            "DEFAULT_PROMPT": "Enter command: ",
+            "BOT_NAME": "Chat-Bot",
+            "START_MSG": "\nHello! I'm Chat-Bot. How can I assist you today?\n\n You can change the user with the command 'change user' or 'switch user'.\n You can change the language with the command 'change language' or 'switch language'.\n",
+            "has_history": "You have a history of previous sessions. Would you like to load it? (yes/no): ",
+
+            "commands": {
+                "exit": {
+                    "command": ["exit"],
+                    "responses": ["Exiting the program. Goodbye!"],
+                    "q": "",
+                    "a": "",
+                    "err": ""
+                },
+                "hi": {
+                    "command": [
+                        "hello", "greetings", "good day", "hi"
+                    ],
+                    "responses": [
+                        "Hello, {username}!", "Glad to see you, {username}!", "Welcome, {username}!"
+                    ],
+                    "q": "",
+                    "a": "",
+                    "err": ""
+                },
+                "bye": {
+                    "command": [
+                        "bye", "goodbye", "see you"
+                    ],
+                    "responses": [
+                        "Goodbye, {username}!", "All the best, {username}!", "See you later, {username}!"
+                    ],
+                    "q": "",
+                    "a": "",
+                    "err": ""
+                },
+                "change_user": {
+                    "command": [
+                        "change user", "switch user"
+                    ],
+                    "responses": [""],
+                    "q": "Enter new username: ",
+                    "a": "Username changed to {username}.",
+                    "err": "Username cannot be empty."
+                },
+                "change_locale": {
+                    "command": [
+                        "change language", "switch language"
+                    ],
+                    "responses": [""],
+                    "q": "Select language (ru/en): ",
+                    "a": "Language changed to English",
+                    "err": "Error: selected language is not available."
+                },
+                "help": {
+                    "command": [
+                        "help", "info", "what can you do"
+                    ],
+                    "responses": [
+                        "I can assist you with simple math calculations and answer some questions.\n To perform calculations, use commands like 'calculate 2 plus 2' or 'compute 5 multiplied by 3', or 'what is 5+9'.\n"
+                    ],
+                    "q": "",
+                    "a": "",
+                    "err": ""
+                }
+            },
+
+            "def_questions": {
+                "how_du": {
+                    "question": [
+                        "how are you", "how do you do", "how have you been"
+                    ],
+                    "answers": ["Thanks for asking! I'm doing well.", "Everything's great, glad to see you!", "Appreciate your interest! I'm doing wonderfully."]
+                },
+                "what_name": {
+                    "question": [
+                        "what's your name", "who are you", "introduce yourself"
+                    ],
+                    "answers": ["My name is Chat-Bot.", "I'm Chat-Bot, nice to meet you!", "I'm your virtual assistant, Chat-Bot."]
+                },
+                "what_can": {
+                    "question": [
+                        "what can you do", "what are your functions", "what are you capable of"
+                    ],
+                    "answers": ["I can solve simple math problems."]
+                }
+            }
+        },
+
+        "CALC": {
+
+            "start_phrase":[
+                "calculate", "compute", "what is", "what's", "evaluate"
+            ],
+
+            "operations": {
+                
+                "sqrt": {
+                    "question": [
+                        "square root", "root", "extract root", "root of"
+                    ],
+                    "answer": "Result: {result}"
+                },
+                "add": {
+                    "question": [
+                        "add",
+                        "plus",
+                        "+",
+                        "sum",
+                        "addition",
+                        "add to"
+                    ],
+                    "answer": "Result: {result}"
+
+                },
+                "sub": {
+                    "question": [
+                        "subtract",
+                        "minus",
+                        "-",
+                        "deduct",
+                        "subtraction",
+                        "subtract from"
+                    ],
+                    "answer": "Result: {result}"
+                },
+                "mul": {
+                    "question": [
+                        "multiply", "times", "*", "multiplication", "multiply by"
+                    ],
+                    "answer": "Result: {result}"
+                },
+                "div": {
+                    "question": [
+                        "divide", "division", "/", "divide by"
+                    ],
+                    "answer": "Result: {result}"
+                },
+                "power": {
+                    "question": [
+                        "to the power of", "^", "raise to the power of"
+                    ],
+                    "answer": "Result: {result}"
+                }
+            },
+            "calc_error": {
+                "invalid_format": "Error: invalid mathematical expression format.",
+                "division_by_zero": "Error: division by zero is not possible.",
+                "unknown_operation": "Error: unknown mathematical operation.",
+                "calc_failed": "Error: calculation failed.",
+                "type_error_msg": "Error: invalid data type for calculation.",
+                "neg_error_msg": "Error: cannot extract root of a negative number."
+            }
+        }
+
+    }
+}
